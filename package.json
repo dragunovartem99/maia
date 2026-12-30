@@ -1,6 +1,6 @@
 {
 	"name": "@dragunovartem99/maia",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Maia-3 human-like chess move prediction in TypeScript: policy distribution, WDL evaluation and move sampling with a runtime-agnostic core and ONNX Runtime adapters for Node and the browser",
 	"keywords": [
 		"chess",
